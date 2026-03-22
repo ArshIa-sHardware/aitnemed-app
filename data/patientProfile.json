@@ -1,0 +1,65 @@
+{
+  "id": "patient-001",
+  "name": "Mr. Wei Chen",
+  "preferred_name": "A-Chen",
+  "age": 80,
+  "primary_language": "Cantonese",
+  "secondary_languages": ["Mandarin", "English"],
+  "loved_one_voice_id": "REPLACE_WITH_CLONED_LOVED_ONE_VOICE_ID",
+  "staff_voice_id": "21m00Tcm4TlvDq8ikWAM",
+  "diagnosis": ["Parkinson's disease", "early-stage dementia"],
+  "known_triggers": [
+    "loud noises",
+    "unfamiliar faces",
+    "darkness",
+    "being alone",
+    "not finding his glasses"
+  ],
+  "comfort_topics": [
+    "tea ceremonies",
+    "Guangzhou",
+    "his old office",
+    "his daughter Mei",
+    "mahjong with friends"
+  ],
+  "life_story": {
+    "childhood": {
+      "description": "Grew up in Guangzhou, China, in a large family of seven siblings. His father was a tea merchant.",
+      "people": ["father (tea merchant)", "mother", "six siblings"],
+      "places": ["Guangzhou", "family tea shop on Shamian Island"],
+      "sensory_cues": ["jasmine tea", "morning dim sum", "river boats"],
+      "comfort_phrases": [
+        "A-Chen, remember the tea your father used to brew in the mornings?",
+        "You are safe, just like at home in Guangzhou."
+      ]
+    },
+    "career": {
+      "description": "Worked as a civil engineer in Hong Kong for 35 years. Was known for his meticulous desk organisation and always keeping his glasses on his desk.",
+      "people": ["colleagues at the firm", "his mentor Mr. Lau"],
+      "places": ["Hong Kong engineering firm", "his organised office desk"],
+      "sensory_cues": ["drafting paper", "pencil on blueprints", "desk lamp"],
+      "comfort_phrases": [
+        "Your glasses are right here on the nightstand, just like on your old desk.",
+        "You did wonderful work. Everything is in order."
+      ]
+    },
+    "family": {
+      "description": "Married for 52 years to his wife Lily, who passed 3 years ago. Has one daughter, Mei, who visits every Sunday.",
+      "people": ["wife Lily (deceased)", "daughter Mei"],
+      "places": ["family home in Kowloon"],
+      "sensory_cues": ["Lily's lotus soup", "Mei's laugh", "Sunday morning cartoons"],
+      "comfort_phrases": [
+        "Mei will be here on Sunday. She loves you very much.",
+        "Lily would be so proud of you."
+      ]
+    },
+    "current_safe_facts": {
+      "description": "Key orienting facts to gently ground him in the present.",
+      "comfort_phrases": [
+        "You are safe at Sunrise Care Home. The nurses here take good care of you.",
+        "Your glasses are on the nightstand, right next to your bed.",
+        "It is evening time. Everything is quiet and safe."
+      ]
+    }
+  }
+}
