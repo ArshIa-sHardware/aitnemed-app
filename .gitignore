@@ -20,3 +20,7 @@ prisma/*.db
 *.pem
 npm-debug.log*
 .vercel
+
+# local database and build cache
+prisma/prisma/dev.db
+*.tsbuildinfo
